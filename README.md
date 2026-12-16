@@ -41,7 +41,7 @@
     </td>
     <td align="center" width="260">
       <a href="https://github.com/ammqr2011?tab=achievements">
-        <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-bronze.png" width="180" height="180" alt="Pull Shark Bronze x2 Achievement" />
+        <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/tiers/pull-shark-bronze.png" width="180" height="180" alt="Pull Shark Bronze x2 Achievement" />
       </a>
       <br />
       <h3>🦈 Pull Shark (x2)</h3>

@@ -41,13 +41,13 @@
     </td>
     <td align="center" width="260">
       <a href="https://github.com/ammqr2011?tab=achievements">
-        <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-default.png" width="180" height="180" alt="Pull Shark Achievement" />
+        <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-bronze.png" width="180" height="180" alt="Pull Shark Bronze x2 Achievement" />
       </a>
       <br />
-      <h3>🦈 Pull Shark</h3>
-      <img src="https://img.shields.io/badge/STATUS-UNLOCKED-7aa2f7?style=for-the-badge" alt="Pull Shark Unlocked" />
+      <h3>🦈 Pull Shark (x2)</h3>
+      <img src="https://img.shields.io/badge/BRONZE-x2%20UNLOCKED-cd7f32?style=for-the-badge" alt="Pull Shark Bronze Unlocked" />
       <br />
-      <sub>Opened pull requests that were merged</sub>
+      <sub>16+ pull requests merged</sub>
     </td>
   </tr>
 </table>
